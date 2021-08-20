@@ -1,5 +1,5 @@
 ```
-cmake .. -DACADOS_UNIT_TESTS=TRUE   \
+cmake ..  -DACADOS_UNIT_TESTS=TRUE   \
           -DACADOS_WITH_QPOASES=TRUE \
           -DACADOS_WITH_HPMPC=FALSE \
           -DACADOS_WITH_QPDUNES=TRUE \
@@ -10,7 +10,7 @@ cmake .. -DACADOS_UNIT_TESTS=TRUE   \
 ```
 
 ```
-cmake .. -DACADOS_UNIT_TESTS=TRUE   \
+cmake ..  -DACADOS_UNIT_TESTS=TRUE   \
           -DACADOS_WITH_QPOASES=TRUE \
           -DACADOS_WITH_HPMPC=FALSE \
           -DACADOS_WITH_QPDUNES=TRUE \
