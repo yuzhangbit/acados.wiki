@@ -1,3 +1,13 @@
+test
+
+```
+cd ${HOME}/acados_osqp6/build
+./test/unit_tests
+```
+
+
+
+
 ```
 cmake ..  -DACADOS_UNIT_TESTS=TRUE   \
           -DACADOS_WITH_QPOASES=TRUE \
